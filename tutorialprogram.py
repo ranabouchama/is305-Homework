@@ -5,6 +5,11 @@ from pathlib import Path
 
 RAW_PATH = Path("data") / "books.csv"
 OUT_DIR = Path("output")
+print(raw_path.exists())        
+out_dir.mkdir(exist_ok=True)    
+
+for file in Path("data").glob("*.csv"):
+    print(file.name)
 
 # left side: the name this program uses. right side: the column header in the raw csv.
 # "title", "rating" and "price" are the main things the code is concerned with; the other values are important for context but not altered.
