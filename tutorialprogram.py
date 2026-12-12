@@ -1,14 +1,3 @@
-“””
-Hope it’s okay that I went ahead and completed a more or less finalized version of my code for 
-this submission. I won’t have a lot of time to work on it later, so I decided to get ahead of the 
-curve, particularly with the hard deadline. Anyway, in essence, it does exactly what I outlined in the outline assignment. Taking the Kaggle dataset I found as its input, the code will clean the data into something easier to work with within python, then it’ll do an error check to see if the required columns (price, title and rating) are present. After that it checks if the entry is usable before splitting them into kept and rejected entries before finally creating a csv that ranks them on either price or rating.
-
-Questions I have:
-You said simply cleaning the data like this isn’t enough after the lightning talk; would it be better if I added a function 
-I’m a little lost on what is meant by including example code; do I pull something from here and turn it into a demo? Or do I come up with something original
-How would you suggest framing the tutorial to make it something more universal for cleaning data sets? I feel like this is a really specific use case.
-“””
-
 import csv
 from collections import Counter
 from pathlib import Path
