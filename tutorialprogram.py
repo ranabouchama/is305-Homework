@@ -15,10 +15,8 @@ for file in Path("data").glob("*.csv"):
 # "title", "rating" and "price" are the main things the code is concerned with; the other values are important for context but not altered.
 COLUMNS = {
     "title": "title",
-    "author": "author",
-    "category": "category",
-    "rating": "rating",
-    "price": "price",
+    "list_price": "price",
+    "average_rating": "rating"
 }
 
 max_rating = 5.0          # 5 stars is the max rating
