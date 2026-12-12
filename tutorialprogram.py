@@ -21,7 +21,7 @@ zero_stars_missing = True  # when there is no rating its missing
 
 missing_values = {"", "n/a", "na", "none", "null", "nan", "-", "unknown"}
 
-# 
+# 1st chunk
 
 def parse_number(text):
     """this cleans messy text by turning them into floats, if there is no value it’ll return “none”
