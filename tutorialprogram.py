@@ -87,8 +87,7 @@ def validate_row(row):
 
 def load_and_clean(path):
 
-# reads the original csv and splits it into the entries to be kept and ones that aren’t. as well as 
-the reasons for their rejection
+# reads the original csv and splits it into the entries to be kept and ones that aren’t. as well as the reasons for their rejection
 
     kept = []
     rejected = []
